@@ -1,33 +1,55 @@
 <에러 위치 선택>
+
 ctrl + .
+
 ctrl + ,
 
+
 <fix>
+
 ctrl + 1
 
+
 <이전 위치 이동>
+
 alt + <-
+
 alt + ->
 
+
 <탭 이동>
+
 ctrl + PgUp
+
 ctrl + PgDn
 
+
 <test 케이스 생성>
+
 test4 입력 후 ctrl + space
 
+
 <method 이동>
+
 ctrl + shift + 위
+
 ctrl + shift + 아래
 
+
 <rename>
+
 alt + shift + r
 
+
 <단어 선택>
+
 alt + shift + <-, ->
 
+
 <코드 이동>
+
 alt + 위
+
 alt + 아래
 
 
